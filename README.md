@@ -28,6 +28,8 @@ The challenges documented here may come from platforms such as TryHackMe, Hack T
 
 - TryHackMe
 - Hack The Box
+- LetsDefend
+- CyberDefenders
 - picoCTF
 - Kali Linux
 - Burp Suite
@@ -36,3 +38,31 @@ The challenges documented here may come from platforms such as TryHackMe, Hack T
 - Python
 
 Tools and platforms will be added as I gain experience using them.
+
+
+
+## Writeup Format
+
+Each challenge writeup may include:
+
+1. Challenge name and platform
+2. Challenge category and difficulty
+3. Objective
+4. Tools used
+5. Investigation methodology
+6. Steps taken
+7. Findings and results
+8. Lessons learned
+
+## Learning Objectives
+
+- Improve practical cybersecurity skills.
+- Develop technical problem-solving abilities.
+- Become familiar with different security tools.
+- Understand common security weaknesses.
+- Improve analytical thinking.
+- Document technical challenges and solutions.
+
+## Current Status
+
+This repository is a work in progress. Writeups will be added as I complete challenges and develop my understanding of different cybersecurity topics.
